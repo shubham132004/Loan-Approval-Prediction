@@ -1,0 +1,8 @@
+streamlit
+requests
+numpy 
+pandas
+matplotlib
+seaborn
+scikit-learn
+imbalanced-learn
